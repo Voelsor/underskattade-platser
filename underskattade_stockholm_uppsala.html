@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b9bec2cd15f872a9ba4ce45ef7ef6cd5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b9bec2cd15f872a9ba4ce45ef7ef6cd5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b9bec2cd15f872a9ba4ce45ef7ef6cd5 = L.map(
+                "map_b9bec2cd15f872a9ba4ce45ef7ef6cd5",
+                {
+                    center: [59.55, 17.95],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 9,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_dcfff1020e4169dc37f8f41b3fb09a46 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+            var marker_4c3cc1d34561a8fcd817475a019d6f28 = L.marker(
+                [59.725, 17.788],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_7a8c6e814952fb9a3fcb839ee4d82acc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_939eab0a085f1c52a6393174fb6cfcc5 = $(`<div id="html_939eab0a085f1c52a6393174fb6cfcc5" style="width: 100.0%; height: 100.0%;">Mora stenar (Knivsta)</div>`)[0];
+            popup_7a8c6e814952fb9a3fcb839ee4d82acc.setContent(html_939eab0a085f1c52a6393174fb6cfcc5);
+        
+
+        marker_4c3cc1d34561a8fcd817475a019d6f28.bindPopup(popup_7a8c6e814952fb9a3fcb839ee4d82acc)
+        ;
+
+        
+    
+    
+            marker_4c3cc1d34561a8fcd817475a019d6f28.bindTooltip(
+                `<div>
+                     Mora stenar (Knivsta)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5bc964814b8965748170c307d8fc3475 = L.marker(
+                [59.3253, 18.0707],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_21038002e34d2425e7b5a1dcaadb292f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b3fdcea81a0cf9bbf5db83e7081b168d = $(`<div id="html_b3fdcea81a0cf9bbf5db83e7081b168d" style="width: 100.0%; height: 100.0%;">Runstenen U 53 (Gamla stan)</div>`)[0];
+            popup_21038002e34d2425e7b5a1dcaadb292f.setContent(html_b3fdcea81a0cf9bbf5db83e7081b168d);
+        
+
+        marker_5bc964814b8965748170c307d8fc3475.bindPopup(popup_21038002e34d2425e7b5a1dcaadb292f)
+        ;
+
+        
+    
+    
+            marker_5bc964814b8965748170c307d8fc3475.bindTooltip(
+                `<div>
+                     Runstenen U 53 (Gamla stan)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9b2954c6bfc521131c9cab8c348b0d61 = L.marker(
+                [59.326, 18.072],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_b802e2fcd96434721effc375a61fa7a5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8f32ae74dd8d173aced5c13e4c1f9500 = $(`<div id="html_8f32ae74dd8d173aced5c13e4c1f9500" style="width: 100.0%; height: 100.0%;">Runfragment i Storkyrkan</div>`)[0];
+            popup_b802e2fcd96434721effc375a61fa7a5.setContent(html_8f32ae74dd8d173aced5c13e4c1f9500);
+        
+
+        marker_9b2954c6bfc521131c9cab8c348b0d61.bindPopup(popup_b802e2fcd96434721effc375a61fa7a5)
+        ;
+
+        
+    
+    
+            marker_9b2954c6bfc521131c9cab8c348b0d61.bindTooltip(
+                `<div>
+                     Runfragment i Storkyrkan
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dee1184af3af77f758f91ffb8f440735 = L.marker(
+                [59.3412, 18.0721],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_66c52b31f6dc24ab907319ca5b683339 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c5916d4cbd81b0b3c6107767f4a52cfe = $(`<div id="html_c5916d4cbd81b0b3c6107767f4a52cfe" style="width: 100.0%; height: 100.0%;">Kungshögen i Humlegården</div>`)[0];
+            popup_66c52b31f6dc24ab907319ca5b683339.setContent(html_c5916d4cbd81b0b3c6107767f4a52cfe);
+        
+
+        marker_dee1184af3af77f758f91ffb8f440735.bindPopup(popup_66c52b31f6dc24ab907319ca5b683339)
+        ;
+
+        
+    
+    
+            marker_dee1184af3af77f758f91ffb8f440735.bindTooltip(
+                `<div>
+                     Kungshögen i Humlegården
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_67b2d4c4db7872902eda19f11f22b773 = L.marker(
+                [59.379, 17.912],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_75164d277fcd4beb15902017dc62c61f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5743a21464bc76439de6dd01ed9ccc74 = $(`<div id="html_5743a21464bc76439de6dd01ed9ccc74" style="width: 100.0%; height: 100.0%;">Kvarnbackens gravfält (Spånga)</div>`)[0];
+            popup_75164d277fcd4beb15902017dc62c61f.setContent(html_5743a21464bc76439de6dd01ed9ccc74);
+        
+
+        marker_67b2d4c4db7872902eda19f11f22b773.bindPopup(popup_75164d277fcd4beb15902017dc62c61f)
+        ;
+
+        
+    
+    
+            marker_67b2d4c4db7872902eda19f11f22b773.bindTooltip(
+                `<div>
+                     Kvarnbackens gravfält (Spånga)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_43091569dbffd5c3cfbc2272b0aef5b3 = L.marker(
+                [59.349, 17.882],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_dbbe76dd68d79489f4eee610558511c7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_450e4f2c8d8eb8faf99bb3bc4c15cf78 = $(`<div id="html_450e4f2c8d8eb8faf99bb3bc4c15cf78" style="width: 100.0%; height: 100.0%;">Hällristningar i Blackeberg</div>`)[0];
+            popup_dbbe76dd68d79489f4eee610558511c7.setContent(html_450e4f2c8d8eb8faf99bb3bc4c15cf78);
+        
+
+        marker_43091569dbffd5c3cfbc2272b0aef5b3.bindPopup(popup_dbbe76dd68d79489f4eee610558511c7)
+        ;
+
+        
+    
+    
+            marker_43091569dbffd5c3cfbc2272b0aef5b3.bindTooltip(
+                `<div>
+                     Hällristningar i Blackeberg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a3ffcea4016f1458fb49213b99e9ec27 = L.marker(
+                [59.312, 18.086],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_9b2b2182e300e7a96a14dc2376ffa93a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e0429ca0468630de0608c57f8845ab41 = $(`<div id="html_e0429ca0468630de0608c57f8845ab41" style="width: 100.0%; height: 100.0%;">Vita bergen (Södermalm)</div>`)[0];
+            popup_9b2b2182e300e7a96a14dc2376ffa93a.setContent(html_e0429ca0468630de0608c57f8845ab41);
+        
+
+        marker_a3ffcea4016f1458fb49213b99e9ec27.bindPopup(popup_9b2b2182e300e7a96a14dc2376ffa93a)
+        ;
+
+        
+    
+    
+            marker_a3ffcea4016f1458fb49213b99e9ec27.bindTooltip(
+                `<div>
+                     Vita bergen (Södermalm)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2e8410fc4cf2c00519e58afb4fb5d925 = L.marker(
+                [59.361, 18.0],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_3097fedb761113a7b035fd94e326ad0f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f7b63aabc06fd9d9e107f0d706ca29ec = $(`<div id="html_f7b63aabc06fd9d9e107f0d706ca29ec" style="width: 100.0%; height: 100.0%;">Solna kyrka</div>`)[0];
+            popup_3097fedb761113a7b035fd94e326ad0f.setContent(html_f7b63aabc06fd9d9e107f0d706ca29ec);
+        
+
+        marker_2e8410fc4cf2c00519e58afb4fb5d925.bindPopup(popup_3097fedb761113a7b035fd94e326ad0f)
+        ;
+
+        
+    
+    
+            marker_2e8410fc4cf2c00519e58afb4fb5d925.bindTooltip(
+                `<div>
+                     Solna kyrka
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d08c4ed9d6d9e05ec2fc6765f8a2440e = L.marker(
+                [59.3247, 18.067],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_833171f57d2828a383bb8b04f3c6ef6e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c52eef018d8ce987c3dbdedfa9780acb = $(`<div id="html_c52eef018d8ce987c3dbdedfa9780acb" style="width: 100.0%; height: 100.0%;">Riddarholmen klosterlämningar</div>`)[0];
+            popup_833171f57d2828a383bb8b04f3c6ef6e.setContent(html_c52eef018d8ce987c3dbdedfa9780acb);
+        
+
+        marker_d08c4ed9d6d9e05ec2fc6765f8a2440e.bindPopup(popup_833171f57d2828a383bb8b04f3c6ef6e)
+        ;
+
+        
+    
+    
+            marker_d08c4ed9d6d9e05ec2fc6765f8a2440e.bindTooltip(
+                `<div>
+                     Riddarholmen klosterlämningar
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1f8e7bd8d767396e1cf37361fd392426 = L.marker(
+                [59.326, 18.072],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_fc06d3ea79290ec2bf3d18e43b689e7b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4b2c7809f1080a2d65c7311340d66c31 = $(`<div id="html_4b2c7809f1080a2d65c7311340d66c31" style="width: 100.0%; height: 100.0%;">Sten Stures grav i Storkyrkan</div>`)[0];
+            popup_fc06d3ea79290ec2bf3d18e43b689e7b.setContent(html_4b2c7809f1080a2d65c7311340d66c31);
+        
+
+        marker_1f8e7bd8d767396e1cf37361fd392426.bindPopup(popup_fc06d3ea79290ec2bf3d18e43b689e7b)
+        ;
+
+        
+    
+    
+            marker_1f8e7bd8d767396e1cf37361fd392426.bindTooltip(
+                `<div>
+                     Sten Stures grav i Storkyrkan
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_99b02aba762007730b74d3abcb9fee42 = L.marker(
+                [59.332, 18.073],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_052b31268e96603349fbf6662aaed6fa = L.popup({"maxWidth": "100%"});
+
+        
+            var html_36d530137178807a4b240c65479bbf6b = $(`<div id="html_36d530137178807a4b240c65479bbf6b" style="width: 100.0%; height: 100.0%;">St. Jacobs kyrka</div>`)[0];
+            popup_052b31268e96603349fbf6662aaed6fa.setContent(html_36d530137178807a4b240c65479bbf6b);
+        
+
+        marker_99b02aba762007730b74d3abcb9fee42.bindPopup(popup_052b31268e96603349fbf6662aaed6fa)
+        ;
+
+        
+    
+    
+            marker_99b02aba762007730b74d3abcb9fee42.bindTooltip(
+                `<div>
+                     St. Jacobs kyrka
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d143182d5be95f2daddc8bd626ce3eaf = L.marker(
+                [59.318, 18.072],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_aa49c42c38e458db48a151eb5abe62e7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6984067be138912b16a1ff2c9f3d7ed2 = $(`<div id="html_6984067be138912b16a1ff2c9f3d7ed2" style="width: 100.0%; height: 100.0%;">Stadsmuseets gårdsmurar (Slussen)</div>`)[0];
+            popup_aa49c42c38e458db48a151eb5abe62e7.setContent(html_6984067be138912b16a1ff2c9f3d7ed2);
+        
+
+        marker_d143182d5be95f2daddc8bd626ce3eaf.bindPopup(popup_aa49c42c38e458db48a151eb5abe62e7)
+        ;
+
+        
+    
+    
+            marker_d143182d5be95f2daddc8bd626ce3eaf.bindTooltip(
+                `<div>
+                     Stadsmuseets gårdsmurar (Slussen)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3af4541dacc2b4b3021683c0052aa4eb = L.marker(
+                [59.334, 18.066],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_dec34a36fb7e789d0a5d7d69fa6e9b3f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dba97f4034a29bd420364a399717b02f = $(`<div id="html_dba97f4034a29bd420364a399717b02f" style="width: 100.0%; height: 100.0%;">Minnesplattan för Brunkebergs slag</div>`)[0];
+            popup_dec34a36fb7e789d0a5d7d69fa6e9b3f.setContent(html_dba97f4034a29bd420364a399717b02f);
+        
+
+        marker_3af4541dacc2b4b3021683c0052aa4eb.bindPopup(popup_dec34a36fb7e789d0a5d7d69fa6e9b3f)
+        ;
+
+        
+    
+    
+            marker_3af4541dacc2b4b3021683c0052aa4eb.bindTooltip(
+                `<div>
+                     Minnesplattan för Brunkebergs slag
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_539f89f4fdc2ccdcdd47ce717b3b16cb = L.marker(
+                [59.317, 18.058],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_d74ab1174cb5b4f5b95d759e71ec204b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2a5f1e2f1e794d15af64fd53642c19bd = $(`<div id="html_2a5f1e2f1e794d15af64fd53642c19bd" style="width: 100.0%; height: 100.0%;">Maria kyrkogård</div>`)[0];
+            popup_d74ab1174cb5b4f5b95d759e71ec204b.setContent(html_2a5f1e2f1e794d15af64fd53642c19bd);
+        
+
+        marker_539f89f4fdc2ccdcdd47ce717b3b16cb.bindPopup(popup_d74ab1174cb5b4f5b95d759e71ec204b)
+        ;
+
+        
+    
+    
+            marker_539f89f4fdc2ccdcdd47ce717b3b16cb.bindTooltip(
+                `<div>
+                     Maria kyrkogård
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_acfacf6e8572229a1aea5d91eac46a01 = L.marker(
+                [59.335, 18.079],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_bee944cc926e166ac831c693186b9d94 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8f0064d3495bb36d56aa943a073c7b73 = $(`<div id="html_8f0064d3495bb36d56aa943a073c7b73" style="width: 100.0%; height: 100.0%;">Armémuseum</div>`)[0];
+            popup_bee944cc926e166ac831c693186b9d94.setContent(html_8f0064d3495bb36d56aa943a073c7b73);
+        
+
+        marker_acfacf6e8572229a1aea5d91eac46a01.bindPopup(popup_bee944cc926e166ac831c693186b9d94)
+        ;
+
+        
+    
+    
+            marker_acfacf6e8572229a1aea5d91eac46a01.bindTooltip(
+                `<div>
+                     Armémuseum
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_56d980d1f9310da469d6395888c92faf = L.marker(
+                [59.667, 18.583],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_19be7b591ac2ccfa1754a55ef6718231 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d1aba21563280a74cba818437d7937c5 = $(`<div id="html_d1aba21563280a74cba818437d7937c5" style="width: 100.0%; height: 100.0%;">Wira bruk</div>`)[0];
+            popup_19be7b591ac2ccfa1754a55ef6718231.setContent(html_d1aba21563280a74cba818437d7937c5);
+        
+
+        marker_56d980d1f9310da469d6395888c92faf.bindPopup(popup_19be7b591ac2ccfa1754a55ef6718231)
+        ;
+
+        
+    
+    
+            marker_56d980d1f9310da469d6395888c92faf.bindTooltip(
+                `<div>
+                     Wira bruk
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_782327919cdff2025d3ae3c3b196a3fb = L.marker(
+                [59.373, 18.045],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_9db3a7e7daf3fe6fcc4c3d722cff0eb0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a6bdb542ca8a78a28ce044dbb33615e2 = $(`<div id="html_a6bdb542ca8a78a28ce044dbb33615e2" style="width: 100.0%; height: 100.0%;">Haga slottsruin</div>`)[0];
+            popup_9db3a7e7daf3fe6fcc4c3d722cff0eb0.setContent(html_a6bdb542ca8a78a28ce044dbb33615e2);
+        
+
+        marker_782327919cdff2025d3ae3c3b196a3fb.bindPopup(popup_9db3a7e7daf3fe6fcc4c3d722cff0eb0)
+        ;
+
+        
+    
+    
+            marker_782327919cdff2025d3ae3c3b196a3fb.bindTooltip(
+                `<div>
+                     Haga slottsruin
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0dc199cc8663622aab4c9eac4ea70888 = L.marker(
+                [59.322, 18.103],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_ead9eadabbeaf802b8333aeae8e5476c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2ebb9f12a66ca08b95042892b1163b60 = $(`<div id="html_2ebb9f12a66ca08b95042892b1163b60" style="width: 100.0%; height: 100.0%;">Rosendals slott</div>`)[0];
+            popup_ead9eadabbeaf802b8333aeae8e5476c.setContent(html_2ebb9f12a66ca08b95042892b1163b60);
+        
+
+        marker_0dc199cc8663622aab4c9eac4ea70888.bindPopup(popup_ead9eadabbeaf802b8333aeae8e5476c)
+        ;
+
+        
+    
+    
+            marker_0dc199cc8663622aab4c9eac4ea70888.bindTooltip(
+                `<div>
+                     Rosendals slott
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c32744f65003887bb40073d86ee44ad1 = L.marker(
+                [59.424, 18.311],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_800e7645c92a9078f530a9c83a5a7c95 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_800144251172b8e1873db284527a4aed = $(`<div id="html_800144251172b8e1873db284527a4aed" style="width: 100.0%; height: 100.0%;">Bogesunds slott</div>`)[0];
+            popup_800e7645c92a9078f530a9c83a5a7c95.setContent(html_800144251172b8e1873db284527a4aed);
+        
+
+        marker_c32744f65003887bb40073d86ee44ad1.bindPopup(popup_800e7645c92a9078f530a9c83a5a7c95)
+        ;
+
+        
+    
+    
+            marker_c32744f65003887bb40073d86ee44ad1.bindTooltip(
+                `<div>
+                     Bogesunds slott
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_eb37b397105ee941459628f862265c9d = L.marker(
+                [59.308, 18.021],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_cbe55dc17df3d4a19afa736ef9b3f993 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c4e94e5f61de33f86f6aeb6523e3a0dc = $(`<div id="html_c4e94e5f61de33f86f6aeb6523e3a0dc" style="width: 100.0%; height: 100.0%;">Klippans skans (Liljeholmen)</div>`)[0];
+            popup_cbe55dc17df3d4a19afa736ef9b3f993.setContent(html_c4e94e5f61de33f86f6aeb6523e3a0dc);
+        
+
+        marker_eb37b397105ee941459628f862265c9d.bindPopup(popup_cbe55dc17df3d4a19afa736ef9b3f993)
+        ;
+
+        
+    
+    
+            marker_eb37b397105ee941459628f862265c9d.bindTooltip(
+                `<div>
+                     Klippans skans (Liljeholmen)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5a4a5d4e100fbc0d002b2d05914e41d8 = L.marker(
+                [59.325, 18.087],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_52fc2abbac395a88633bc042a8efd548 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0bc3ddbe43a73170f3f808cee6dbcca0 = $(`<div id="html_0bc3ddbe43a73170f3f808cee6dbcca0" style="width: 100.0%; height: 100.0%;">Skeppsholmens befästningar</div>`)[0];
+            popup_52fc2abbac395a88633bc042a8efd548.setContent(html_0bc3ddbe43a73170f3f808cee6dbcca0);
+        
+
+        marker_5a4a5d4e100fbc0d002b2d05914e41d8.bindPopup(popup_52fc2abbac395a88633bc042a8efd548)
+        ;
+
+        
+    
+    
+            marker_5a4a5d4e100fbc0d002b2d05914e41d8.bindTooltip(
+                `<div>
+                     Skeppsholmens befästningar
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1ae29fb9c0d69b8ed1351b53d2d0b519 = L.marker(
+                [59.312, 18.149],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_22c753d366128c16459ee74886371514 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3e13892089d85041e46ba47fb06b2d4b = $(`<div id="html_3e13892089d85041e46ba47fb06b2d4b" style="width: 100.0%; height: 100.0%;">Kvarnholmen (Nacka)</div>`)[0];
+            popup_22c753d366128c16459ee74886371514.setContent(html_3e13892089d85041e46ba47fb06b2d4b);
+        
+
+        marker_1ae29fb9c0d69b8ed1351b53d2d0b519.bindPopup(popup_22c753d366128c16459ee74886371514)
+        ;
+
+        
+    
+    
+            marker_1ae29fb9c0d69b8ed1351b53d2d0b519.bindTooltip(
+                `<div>
+                     Kvarnholmen (Nacka)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_223416868c4a89bd2ca2f54bb644a9e4 = L.marker(
+                [59.321, 18.058],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_df8207e7ab977af44e1a0b8e9adef4f6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_af4e43322a289e3ffcef7550bcac83f9 = $(`<div id="html_af4e43322a289e3ffcef7550bcac83f9" style="width: 100.0%; height: 100.0%;">Bastugatan (Södermalm)</div>`)[0];
+            popup_df8207e7ab977af44e1a0b8e9adef4f6.setContent(html_af4e43322a289e3ffcef7550bcac83f9);
+        
+
+        marker_223416868c4a89bd2ca2f54bb644a9e4.bindPopup(popup_df8207e7ab977af44e1a0b8e9adef4f6)
+        ;
+
+        
+    
+    
+            marker_223416868c4a89bd2ca2f54bb644a9e4.bindTooltip(
+                `<div>
+                     Bastugatan (Södermalm)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cca342428cb718e7adbcf1c73c6e010d = L.marker(
+                [59.319, 18.059],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_49d2b44e2be3c2e5b09fd679507004f4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_db902701e97c90f8827b9980be477c21 = $(`<div id="html_db902701e97c90f8827b9980be477c21" style="width: 100.0%; height: 100.0%;">Kvastmakartrappan (Södermalm)</div>`)[0];
+            popup_49d2b44e2be3c2e5b09fd679507004f4.setContent(html_db902701e97c90f8827b9980be477c21);
+        
+
+        marker_cca342428cb718e7adbcf1c73c6e010d.bindPopup(popup_49d2b44e2be3c2e5b09fd679507004f4)
+        ;
+
+        
+    
+    
+            marker_cca342428cb718e7adbcf1c73c6e010d.bindTooltip(
+                `<div>
+                     Kvastmakartrappan (Södermalm)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c419fce8716542dca687054ee0e13d23 = L.marker(
+                [59.319, 18.046],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_0bb2d8ac148c1c3a2cd142906e30f84b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_aea24eadf4867595237e6e835262901f = $(`<div id="html_aea24eadf4867595237e6e835262901f" style="width: 100.0%; height: 100.0%;">Skinnarviksberget</div>`)[0];
+            popup_0bb2d8ac148c1c3a2cd142906e30f84b.setContent(html_aea24eadf4867595237e6e835262901f);
+        
+
+        marker_c419fce8716542dca687054ee0e13d23.bindPopup(popup_0bb2d8ac148c1c3a2cd142906e30f84b)
+        ;
+
+        
+    
+    
+            marker_c419fce8716542dca687054ee0e13d23.bindTooltip(
+                `<div>
+                     Skinnarviksberget
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2b3a1613dbd88269559018fcfcaf1f0e = L.marker(
+                [59.272, 18.099],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_11476a055afc0b8bf36e0f06eebe22b6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3d6b5561b682477ee63b18b2442e5093 = $(`<div id="html_3d6b5561b682477ee63b18b2442e5093" style="width: 100.0%; height: 100.0%;">Skogskyrkogården</div>`)[0];
+            popup_11476a055afc0b8bf36e0f06eebe22b6.setContent(html_3d6b5561b682477ee63b18b2442e5093);
+        
+
+        marker_2b3a1613dbd88269559018fcfcaf1f0e.bindPopup(popup_11476a055afc0b8bf36e0f06eebe22b6)
+        ;
+
+        
+    
+    
+            marker_2b3a1613dbd88269559018fcfcaf1f0e.bindTooltip(
+                `<div>
+                     Skogskyrkogården
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e98751bbb379cadc8eb374e3b41743c3 = L.marker(
+                [59.325, 18.07],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_efea95e027d08065921ec68c9a7537f0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4b46265465b01dc9a73fd4d131a13009 = $(`<div id="html_4b46265465b01dc9a73fd4d131a13009" style="width: 100.0%; height: 100.0%;">Spektens gränd (Gamla stan)</div>`)[0];
+            popup_efea95e027d08065921ec68c9a7537f0.setContent(html_4b46265465b01dc9a73fd4d131a13009);
+        
+
+        marker_e98751bbb379cadc8eb374e3b41743c3.bindPopup(popup_efea95e027d08065921ec68c9a7537f0)
+        ;
+
+        
+    
+    
+            marker_e98751bbb379cadc8eb374e3b41743c3.bindTooltip(
+                `<div>
+                     Spektens gränd (Gamla stan)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1c7959a1d70e6e455f9842ff9d11ad85 = L.marker(
+                [59.325, 18.07],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_b1d92ed36217be486266696f379411d8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_37c16bdba259afb7420f9c6d70627a9c = $(`<div id="html_37c16bdba259afb7420f9c6d70627a9c" style="width: 100.0%; height: 100.0%;">Helga Lekamens gränd (Gamla stan)</div>`)[0];
+            popup_b1d92ed36217be486266696f379411d8.setContent(html_37c16bdba259afb7420f9c6d70627a9c);
+        
+
+        marker_1c7959a1d70e6e455f9842ff9d11ad85.bindPopup(popup_b1d92ed36217be486266696f379411d8)
+        ;
+
+        
+    
+    
+            marker_1c7959a1d70e6e455f9842ff9d11ad85.bindTooltip(
+                `<div>
+                     Helga Lekamens gränd (Gamla stan)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_914cd16dcc05cda1ba84d23763cc5cfb = L.marker(
+                [59.324, 18.066],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_b9b22a4c22212fe9c3bcd421a56e2bd3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0a4c50d7984ae26bb6886bb0e0856bae = $(`<div id="html_0a4c50d7984ae26bb6886bb0e0856bae" style="width: 100.0%; height: 100.0%;">Sten Sture-monumentet (Riddarholmen)</div>`)[0];
+            popup_b9b22a4c22212fe9c3bcd421a56e2bd3.setContent(html_0a4c50d7984ae26bb6886bb0e0856bae);
+        
+
+        marker_914cd16dcc05cda1ba84d23763cc5cfb.bindPopup(popup_b9b22a4c22212fe9c3bcd421a56e2bd3)
+        ;
+
+        
+    
+    
+            marker_914cd16dcc05cda1ba84d23763cc5cfb.bindTooltip(
+                `<div>
+                     Sten Sture-monumentet (Riddarholmen)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0658532d68ad11788598b15d824214a6 = L.marker(
+                [59.892, 17.633],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_f5594a3269a294b826173071ded6d95b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4def5cca3892a83fcb1b651e0aaf5fd9 = $(`<div id="html_4def5cca3892a83fcb1b651e0aaf5fd9" style="width: 100.0%; height: 100.0%;">Gamla Uppsala högar</div>`)[0];
+            popup_f5594a3269a294b826173071ded6d95b.setContent(html_4def5cca3892a83fcb1b651e0aaf5fd9);
+        
+
+        marker_0658532d68ad11788598b15d824214a6.bindPopup(popup_f5594a3269a294b826173071ded6d95b)
+        ;
+
+        
+    
+    
+            marker_0658532d68ad11788598b15d824214a6.bindTooltip(
+                `<div>
+                     Gamla Uppsala högar
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_162b05e59df6de74b9bbd2b1e71f64d5 = L.marker(
+                [59.906, 17.676],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_abcbe05c236ef01f08ab36e546e68246 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e2cdf3fe72a12c477955d46df7e739f2 = $(`<div id="html_e2cdf3fe72a12c477955d46df7e739f2" style="width: 100.0%; height: 100.0%;">Valsgärde gravfält</div>`)[0];
+            popup_abcbe05c236ef01f08ab36e546e68246.setContent(html_e2cdf3fe72a12c477955d46df7e739f2);
+        
+
+        marker_162b05e59df6de74b9bbd2b1e71f64d5.bindPopup(popup_abcbe05c236ef01f08ab36e546e68246)
+        ;
+
+        
+    
+    
+            marker_162b05e59df6de74b9bbd2b1e71f64d5.bindTooltip(
+                `<div>
+                     Valsgärde gravfält
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7ca26a0fe88dd7d907a5f7533734a2e7 = L.marker(
+                [59.857, 17.668],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_c7edfb55504f2c9a3bb01a662acb223f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e6f66ca124ad771201bb954c35bd0f49 = $(`<div id="html_e6f66ca124ad771201bb954c35bd0f49" style="width: 100.0%; height: 100.0%;">Tunagårdens runstenar</div>`)[0];
+            popup_c7edfb55504f2c9a3bb01a662acb223f.setContent(html_e6f66ca124ad771201bb954c35bd0f49);
+        
+
+        marker_7ca26a0fe88dd7d907a5f7533734a2e7.bindPopup(popup_c7edfb55504f2c9a3bb01a662acb223f)
+        ;
+
+        
+    
+    
+            marker_7ca26a0fe88dd7d907a5f7533734a2e7.bindTooltip(
+                `<div>
+                     Tunagårdens runstenar
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7bd7538c42b74c705b706fc5b1345ea8 = L.marker(
+                [59.876, 17.701],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_0a4af77773887c456f3754c4b799d0f0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e0e111291f426dcef62e4fd405e98a3d = $(`<div id="html_e0e111291f426dcef62e4fd405e98a3d" style="width: 100.0%; height: 100.0%;">Löten kyrkoruin</div>`)[0];
+            popup_0a4af77773887c456f3754c4b799d0f0.setContent(html_e0e111291f426dcef62e4fd405e98a3d);
+        
+
+        marker_7bd7538c42b74c705b706fc5b1345ea8.bindPopup(popup_0a4af77773887c456f3754c4b799d0f0)
+        ;
+
+        
+    
+    
+            marker_7bd7538c42b74c705b706fc5b1345ea8.bindTooltip(
+                `<div>
+                     Löten kyrkoruin
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cc08da4a8343ea22cbc16f33cd1d92f7 = L.marker(
+                [59.727, 17.801],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_c9f5e8bf93981467d97cd9d427f07be1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2bab25582792184a1b5f84530fac6000 = $(`<div id="html_2bab25582792184a1b5f84530fac6000" style="width: 100.0%; height: 100.0%;">Broby gravfält (Knivsta)</div>`)[0];
+            popup_c9f5e8bf93981467d97cd9d427f07be1.setContent(html_2bab25582792184a1b5f84530fac6000);
+        
+
+        marker_cc08da4a8343ea22cbc16f33cd1d92f7.bindPopup(popup_c9f5e8bf93981467d97cd9d427f07be1)
+        ;
+
+        
+    
+    
+            marker_cc08da4a8343ea22cbc16f33cd1d92f7.bindTooltip(
+                `<div>
+                     Broby gravfält (Knivsta)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ce50638af15e41e2c77ac98d79e85265 = L.marker(
+                [59.859, 17.641],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_4bfa57671e1124bf1170c254ffff2aa4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7b97c2a281090b0f579c26c25c00c2f5 = $(`<div id="html_7b97c2a281090b0f579c26c25c00c2f5" style="width: 100.0%; height: 100.0%;">Helga Trefaldighets kyrka (Uppsala)</div>`)[0];
+            popup_4bfa57671e1124bf1170c254ffff2aa4.setContent(html_7b97c2a281090b0f579c26c25c00c2f5);
+        
+
+        marker_ce50638af15e41e2c77ac98d79e85265.bindPopup(popup_4bfa57671e1124bf1170c254ffff2aa4)
+        ;
+
+        
+    
+    
+            marker_ce50638af15e41e2c77ac98d79e85265.bindTooltip(
+                `<div>
+                     Helga Trefaldighets kyrka (Uppsala)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_fc8d8b455d4d32d83182a66082ee3cb3 = L.marker(
+                [59.837, 17.667],
+                {}
+            ).addTo(map_b9bec2cd15f872a9ba4ce45ef7ef6cd5);
+        
+    
+        var popup_733de0b0da07639a0fe633fa962ca291 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8b7508468aeb889faff08654f43b4c31 = $(`<div id="html_8b7508468aeb889faff08654f43b4c31" style="width: 100.0%; height: 100.0%;">Kungsängsliljornas naturreservat</div>`)[0];
+            popup_733de0b0da07639a0fe633fa962ca291.setContent(html_8b7508468aeb889faff08654f43b4c31);
+        
+
+        marker_fc8d8b455d4d32d83182a66082ee3cb3.bindPopup(popup_733de0b0da07639a0fe633fa962ca291)
+        ;
+
+        
+    
+    
+            marker_fc8d8b455d4d32d83182a66082ee3cb3.bindTooltip(
+                `<div>
+                     Kungsängsliljornas naturreservat
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
